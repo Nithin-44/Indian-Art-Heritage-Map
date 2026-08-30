@@ -1,0 +1,514 @@
+.map-header {
+    padding: 100px 0 70px;
+    text-align: center;
+}
+
+.map-header .container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.map-header h1 {
+    font-size: clamp(3.5rem, 7vw, 6rem);
+    line-height: 0.95;
+    color: #2c241e;
+    margin: 20px 0 30px;
+}
+
+.map-header .intro {
+    max-width: 700px;
+    margin: 0 auto;
+    font-size: 1.2rem;
+    line-height: 1.8;
+    color: #4a4038;
+}
+
+.back-link {
+    display: inline-block;
+    text-decoration: none;
+    color: #2c241e;
+    font-weight: 700;
+    margin-bottom: 35px;
+    border-bottom: 1px solid #98743e;
+    padding-bottom: 7px;
+    transition: 0.3s ease;
+}
+
+.back-link:hover {
+    color: #98743e;
+    padding-left: 5px;
+}
+
+.container {
+    width: 88%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.eyebrow {
+    font-size: 0.75rem;
+    letter-spacing: 3px;
+    color: #80653f;
+    font-weight: 700;
+    margin: 0;
+}
+
+.map-section {
+    padding: 60px 0 120px;
+}
+
+.map-container {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 45px;
+    align-items: stretch;
+}
+
+.india-map {
+    width: 100%;
+    height: 700px;
+
+    border: 1px solid #cbb58c;
+
+    overflow: hidden;
+    touch-action: pan-x pan-y;
+}
+
+.leaflet-container {
+    width: 100%;
+    height: 700px;
+
+    font-family: inherit;
+    background: #eee2cc;
+}
+
+.leaflet-popup-content-wrapper {
+    border-radius: 0;
+}
+
+.leaflet-popup-content {
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+.leaflet-tooltip {
+    border-radius: 0;
+    border: 1px solid #cbb58c;
+
+    background: #2c241e;
+    color: #f8f3e9;
+
+    font-family: inherit;
+    font-weight: 700;
+}
+
+.leaflet-tooltip-top::before {
+    border-top-color: #2c241e;
+}
+
+.location-info {
+    background: #f8f3e9;
+
+    border: 1px solid #cbb58c;
+
+    min-height: 700px;
+
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+.location-placeholder {
+    min-height: 700px;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    padding: 50px;
+
+    box-sizing: border-box;
+}
+
+.placeholder-icon {
+    font-size: 2rem;
+    color: #98743e;
+    margin-bottom: 20px;
+}
+
+.location-placeholder h3 {
+    font-size: 2rem;
+    color: #2c241e;
+    margin-bottom: 15px;
+}
+
+.location-placeholder p {
+    max-width: 400px;
+    color: #4a4038;
+    line-height: 1.8;
+}
+
+.detail-image {
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+}
+
+.detail-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+}
+
+.detail-content {
+    padding: 35px;
+}
+
+.detail-region {
+    display: block;
+
+    font-size: 0.7rem;
+    letter-spacing: 3px;
+    font-weight: 700;
+
+    color: #80653f;
+
+    margin-bottom: 15px;
+}
+
+.detail-content h2 {
+    font-size: 3rem;
+    line-height: 1;
+
+    color: #2c241e;
+
+    margin: 0 0 10px;
+}
+
+.detail-state {
+    color: #80653f;
+    font-weight: 700;
+
+    margin-bottom: 20px;
+}
+
+.detail-art-style {
+    display: inline-block;
+
+    background: #2c241e;
+    color: #f8f3e9;
+
+    padding: 9px 14px;
+
+    font-size: 0.8rem;
+    font-weight: 700;
+
+    margin-bottom: 25px;
+}
+
+.detail-description {
+    font-size: 1rem;
+    line-height: 1.8;
+
+    color: #4a4038;
+
+    margin-bottom: 30px;
+}
+
+.historical-context {
+    border-top: 1px solid #cbb58c;
+
+    padding-top: 25px;
+    margin-top: 25px;
+}
+
+.historical-context h3 {
+    color: #2c241e;
+
+    font-size: 1.2rem;
+
+    margin-bottom: 12px;
+}
+
+.historical-context p {
+    color: #4a4038;
+
+    line-height: 1.7;
+}
+
+.artwork-info {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 20px;
+
+    border-top: 1px solid #cbb58c;
+
+    padding-top: 25px;
+
+    margin-top: 25px;
+}
+
+.artwork-info div {
+    display: flex;
+    flex-direction: column;
+
+    gap: 8px;
+}
+
+.artwork-info span {
+    font-size: 0.65rem;
+    letter-spacing: 2px;
+
+    color: #80653f;
+
+    font-weight: 700;
+}
+
+.artwork-info strong {
+    font-size: 0.95rem;
+    line-height: 1.5;
+
+    color: #2c241e;
+}
+
+.locations-section {
+    padding: 100px 0 120px;
+
+    border-top: 1px solid #cbb58c;
+}
+
+.location-cards {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 28px;
+}
+
+.location-card {
+    display: grid;
+
+    grid-template-columns: 0.8fr 1.2fr;
+
+    background: #f8f3e9;
+
+    border: 1px solid #cbb58c;
+
+    overflow: hidden;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.location-card:hover,
+.location-card.active {
+    transform: translateY(-5px);
+
+    border-color: #98743e;
+
+    box-shadow:
+        0 15px 35px rgba(44, 36, 30, 0.1);
+}
+
+.location-card-image {
+    min-height: 280px;
+
+    overflow: hidden;
+}
+
+.location-card-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+
+    transition: transform 0.5s ease;
+}
+
+.location-card:hover .location-card-image img {
+    transform: scale(1.05);
+}
+
+.location-card-content {
+    padding: 30px;
+}
+
+.location-region {
+    display: block;
+
+    font-size: 0.65rem;
+    letter-spacing: 2px;
+
+    color: #80653f;
+
+    font-weight: 700;
+
+    margin-bottom: 12px;
+}
+
+.location-card h3 {
+    font-size: 2rem;
+    line-height: 1;
+
+    color: #2c241e;
+
+    margin: 0 0 7px;
+}
+
+.location-state {
+    color: #98743e;
+
+    font-size: 0.85rem;
+
+    font-weight: 700;
+
+    margin-bottom: 18px;
+}
+
+.location-card-content > p:not(.location-state) {
+    color: #4a4038;
+
+    font-size: 0.9rem;
+
+    line-height: 1.7;
+
+    margin-bottom: 22px;
+}
+
+.explore-location {
+    border: none;
+
+    border-bottom: 1px solid #98743e;
+
+    background: transparent;
+
+    color: #2c241e;
+
+    font-size: 0.9rem;
+
+    font-weight: 700;
+
+    padding: 0 0 7px;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+.explore-location:hover {
+    color: #98743e;
+
+    padding-left: 5px;
+}
+
+@media (max-width: 1000px) {
+
+    .map-container {
+        grid-template-columns: 1fr;
+    }
+
+    .india-map,
+    .leaflet-container {
+        height: 600px;
+    }
+
+    .location-info {
+        min-height: auto;
+    }
+
+    .location-placeholder {
+        min-height: 400px;
+    }
+
+    .location-cards {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 700px) {
+
+    .map-header {
+        padding: 70px 0 50px;
+    }
+
+    .map-section {
+        padding: 40px 0 80px;
+    }
+
+    .locations-section {
+        padding: 70px 0 80px;
+    }
+
+    .container {
+        width: 92%;
+    }
+
+    .india-map,
+    .leaflet-container {
+        height: 500px;
+    }
+
+    .detail-image {
+        height: 250px;
+    }
+
+    .detail-content {
+        padding: 25px;
+    }
+
+    .detail-content h2 {
+        font-size: 2.3rem;
+    }
+
+    .artwork-info {
+        grid-template-columns: 1fr;
+    }
+
+    .location-card {
+        grid-template-columns: 1fr;
+    }
+
+    .location-card-image {
+        height: 250px;
+        min-height: 0;
+    }
+
+    .location-card-content {
+        padding: 25px;
+    }
+
+}
+
+@media (max-width: 450px) {
+
+    .map-header h1 {
+        font-size: 3rem;
+    }
+
+    .section-heading h2 {
+        font-size: 2.7rem;
+    }
+
+    .india-map,
+    .leaflet-container {
+        height: 420px;
+    }
+
+    .location-placeholder {
+        padding: 30px;
+    }
+
+}

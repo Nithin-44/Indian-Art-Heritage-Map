@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Indian Art Map</title>
+    <link
+        rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    />
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/map.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="map-header">
+        <div class="container">
+            <a href="index.html" class="back-link">← Back to Home</a>
+
+            <p class="eyebrow">INDIAN ART & HERITAGE</p>
+
+            <h1>Interactive Art Map</h1>
+
+            <p class="intro">
+                Explore important locations across India that shaped
+                the country's rich artistic and cultural heritage.
+            </p>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="map-section">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="eyebrow">EXPLORE INDIA</p>
+
+                    <h2>
+                        Discover Art Across<br>
+                        the Country
+                    </h2>
+
+                    <p>
+                        Select a location on the map to explore its
+                        artistic traditions, history, artists and
+                        important artworks.
+                    </p>
+                </div>
+
+                <div class="map-container">
+
+                    <div
+                        id="india-map"
+                        class="india-map"
+                        role="application"
+                        aria-label="Interactive map showing important Indian art and heritage locations">
+                    </div>
+
+                    <aside id="location-info" class="location-info">
+
+                        <div class="location-placeholder">
+
+                            <span class="placeholder-icon">✦</span>
+
+                            <h3>Select a Location</h3>
+
+                            <p>
+                                Click on any marker on the map to
+                                discover an important centre of
+                                Indian art and heritage.
+                            </p>
+
+                        </div>
+
+                    </aside>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="locations-section">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="eyebrow">8 ART CENTRES</p>
+
+                    <h2>Explore the Locations</h2>
+                </div>
+
+
+                <div id="location-cards" class="location-cards">
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+    <script
+        src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js">
+    </script>
+
+    <script src="data/locations.js"></script>
+    <script src="js/map.js"></script>
+
+</body>
+</html>
